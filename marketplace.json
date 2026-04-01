@@ -1,0 +1,13 @@
+{
+  "plugins": [
+    {
+      "name": "repo-analyzer",
+      "repo": "https://github.com/your-org/repo-analyzer",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-gen",
+      "repo": "https://github.com/your-org/test-gen"
+    }
+  ]
+}
